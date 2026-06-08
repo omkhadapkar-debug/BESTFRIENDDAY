@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Best Friends Day</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+    text-align:center;
+    color:white;
+    padding:50px;
+}
+.card{
+    background:rgba(255,255,255,0.15);
+    padding:30px;
+    border-radius:20px;
+    max-width:500px;
+    margin:auto;
+}
+h1{font-size:2.2rem;}
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:16px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>💖 Happy Best Friends Day 💖</h1>
+    <h2 id="friendName">My Best Friend</h2>
+
+```
+<p>
+    Thank you for all the laughter, support, and memories.
+    You're one of the most special people in my life! 🌸✨
+</p>
+
+<button onclick="showMessage()">Click Here ❤️</button>
+
+<p id="msg"></p>
+```
+
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const name = params.get("name");
+
+if(name){
+    document.getElementById("friendName").innerText = name;
+}
+
+function showMessage(){
+    document.getElementById("msg").innerHTML =
+    "🤗 No matter what happens, you'll always be my best friend. Happy Best Friends Day! 💕";
+}
+</script>
+
+</body>
+</html>
