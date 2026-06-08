@@ -1,67 +1,119 @@
 <!DOCTYPE html>
-
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Best Friends Day</title>
+<title>A Surprise For Mishtiii 💖</title>
 <style>
 body{
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg,#ff9a9e,#fad0c4);
-    text-align:center;
-    color:white;
-    padding:50px;
+margin:0;font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff9ecf,#ffd6e7);
+overflow-x:hidden;color:#fff;text-align:center;
 }
-.card{
-    background:rgba(255,255,255,0.15);
-    padding:30px;
-    border-radius:20px;
-    max-width:500px;
-    margin:auto;
+.page{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
+.hidden{display:none}
+.photo{
+width:240px;height:240px;border-radius:50%;
+object-fit:cover;border:6px solid white;
+box-shadow:0 0 25px rgba(255,255,255,.8);
 }
-h1{font-size:2.2rem;}
 button{
-    padding:12px 25px;
-    border:none;
-    border-radius:25px;
-    cursor:pointer;
-    font-size:16px;
+padding:12px 24px;border:none;border-radius:30px;
+font-size:18px;cursor:pointer;
+}
+.heart{
+position:fixed;bottom:-20px;font-size:20px;
+animation:float 8s linear infinite;
+}
+@keyframes float{
+from{transform:translateY(0)}
+to{transform:translateY(-110vh)}
+}
+#typed{font-size:24px;max-width:700px}
+.card{
+background:rgba(255,255,255,.15);
+padding:20px;border-radius:20px;max-width:700px;
+backdrop-filter:blur(8px)
 }
 </style>
 </head>
 <body>
 
-<div class="card">
-    <h1>💖 Happy Best Friends Day 💖</h1>
-    <h2 id="friendName">My Best Friend</h2>
+<div id="page1" class="page">
+<h1>💖 A Special Surprise For Mishtiii 💖</h1>
+<h2>From Your Butterscotchhh ❤️</h2>
+<h1 id="count">5</h1>
+<p>Loading your surprise...</p>
+</div>
 
-```
+<div id="page2" class="page hidden">
+<h1 id="typed"></h1>
+<img src="Mishtiii.jpg" class="photo" alt="Mishtiii">
+<br><br>
+<button onclick="showLetter()">Open My Heart 💌</button>
+</div>
+
+<div id="page3" class="page hidden">
+<div class="card">
+<h2>🌸 About My Mishtiii 🌸</h2>
 <p>
-    Thank you for all the laughter, support, and memories.
-    You're one of the most special people in my life! 🌸✨
+Mishtiii is cute, caring and truly special.
+She knows my moods, my secrets, my random thoughts and still stays by my side.
+Some people become friends, but a few become family.
+She's one of those rare people. 💕
 </p>
 
-<button onclick="showMessage()">Click Here ❤️</button>
-
-<p id="msg"></p>
-```
-
+<h2>💌 Dear Mishtiii</h2>
+<p>
+Thank you for every laugh, every memory and every conversation.
+Thank you for understanding me even when words aren't enough.
+Life feels brighter because you're in it.
+No matter where life takes us, I'll always be grateful that I met someone as wonderful as you.
+<br><br>
+Happy Best Friends Day ❤️
+<br><br>
+Forever grateful,<br>
+<b>Your Butterscotchhh ✨</b>
+</p>
+</div>
 </div>
 
 <script>
-const params = new URLSearchParams(window.location.search);
-const name = params.get("name");
-
-if(name){
-    document.getElementById("friendName").innerText = name;
+for(let i=0;i<40;i++){
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='💖';
+h.style.left=Math.random()*100+'vw';
+h.style.animationDuration=(5+Math.random()*5)+'s';
+document.body.appendChild(h);
 }
 
-function showMessage(){
-    document.getElementById("msg").innerHTML =
-    "🤗 No matter what happens, you'll always be my best friend. Happy Best Friends Day! 💕";
+let c=5;
+let timer=setInterval(()=>{
+c--;
+document.getElementById('count').innerText=c;
+if(c<=0){
+clearInterval(timer);
+document.getElementById('page1').classList.add('hidden');
+document.getElementById('page2').classList.remove('hidden');
+typeText();
+}
+},1000);
+
+const msg="Dear Mishtiii... A little surprise from your Butterscotchhh ❤️";
+let i=0;
+function typeText(){
+let t=setInterval(()=>{
+document.getElementById('typed').innerHTML+=msg.charAt(i);
+i++;
+if(i>=msg.length) clearInterval(t);
+},70);
+}
+
+function showLetter(){
+document.getElementById('page2').classList.add('hidden');
+document.getElementById('page3').classList.remove('hidden');
 }
 </script>
-
 </body>
 </html>
