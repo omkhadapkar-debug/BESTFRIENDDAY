@@ -3,117 +3,330 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Surprise For Mishtiii 💖</title>
+<title>For My Mishtiii ❤️</title>
+
 <style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
 body{
-margin:0;font-family:Arial,sans-serif;
-background:linear-gradient(135deg,#ff9ecf,#ffd6e7);
-overflow-x:hidden;color:#fff;text-align:center;
+background:#000;
+overflow-x:hidden;
+color:white;
+text-align:center;
 }
-.page{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px}
-.hidden{display:none}
+
+.page{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.hidden{
+display:none;
+}
+
+/* Viral Text */
+
+.viral{
+font-size:60px;
+font-weight:900;
+text-transform:uppercase;
+letter-spacing:4px;
+text-shadow:
+0 0 10px #ff4da6,
+0 0 20px #ff4da6,
+0 0 40px #ff4da6;
+animation:zoom 1s ease forwards;
+}
+
+@keyframes zoom{
+from{
+opacity:0;
+transform:scale(0.3);
+}
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+#count{
+font-size:120px;
+font-weight:900;
+margin-top:20px;
+text-shadow:0 0 30px white;
+}
+
+.subtitle{
+font-size:22px;
+margin-top:15px;
+opacity:.8;
+}
+
+/* Photo */
+
 .photo{
-width:240px;height:240px;border-radius:50%;
-object-fit:cover;border:6px solid white;
-box-shadow:0 0 25px rgba(255,255,255,.8);
+width:280px;
+height:280px;
+border-radius:50%;
+object-fit:cover;
+border:6px solid white;
+box-shadow:
+0 0 20px #ff4da6,
+0 0 40px #ff4da6;
 }
+
+/* Button */
+
 button{
-padding:12px 24px;border:none;border-radius:30px;
-font-size:18px;cursor:pointer;
+padding:15px 35px;
+font-size:20px;
+font-weight:bold;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:#ff4da6;
+color:white;
+box-shadow:0 0 20px #ff4da6;
+transition:.3s;
 }
-.heart{
-position:fixed;bottom:-20px;font-size:20px;
-animation:float 8s linear infinite;
+
+button:hover{
+transform:scale(1.1);
 }
-@keyframes float{
-from{transform:translateY(0)}
-to{transform:translateY(-110vh)}
+
+/* Typing */
+
+#typed{
+font-size:35px;
+font-weight:bold;
+max-width:800px;
+line-height:1.5;
+text-shadow:0 0 10px #ff4da6;
 }
-#typed{font-size:24px;max-width:700px}
+
+/* Letter */
+
 .card{
-background:rgba(255,255,255,.15);
-padding:20px;border-radius:20px;max-width:700px;
-backdrop-filter:blur(8px)
+max-width:850px;
+background:rgba(255,255,255,.08);
+padding:35px;
+border-radius:25px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 30px rgba(255,255,255,.2);
 }
+
+.card h2{
+margin-bottom:15px;
+color:#ff8fc8;
+}
+
+.card p{
+font-size:22px;
+line-height:1.8;
+}
+
+/* Hearts */
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:25px;
+animation:float linear infinite;
+pointer-events:none;
+}
+
+@keyframes float{
+from{
+transform:translateY(0);
+}
+to{
+transform:translateY(-120vh);
+}
+}
+
 </style>
 </head>
+
 <body>
 
+<!-- PAGE 1 -->
+
 <div id="page1" class="page">
-<h1>💖 A Special Surprise For Mishtiii 💖</h1>
-<h2>From Your Butterscotchhh ❤️</h2>
-<h1 id="count">5</h1>
-<p>Loading your surprise...</p>
+
+<h1 class="viral">Happy</h1>
+<h1 class="viral">Best Friend's</h1>
+<h1 class="viral">Day ❤️</h1>
+
+<div id="count">5</div>
+
+<p class="subtitle">
+A Surprise For Mishtiii ✨
+</p>
+
 </div>
+
+<!-- PAGE 2 -->
 
 <div id="page2" class="page hidden">
+
 <h1 id="typed"></h1>
-<img src="Mishtiii.jpg" class="photo" alt="Mishtiii">
+
 <br><br>
-<button onclick="showLetter()">Open My Heart 💌</button>
+
+<img src="Mishtiii.jpg" class="photo">
+
+<br><br>
+
+<button onclick="showLetter()">
+Open My Heart 💌
+</button>
+
 </div>
+
+<!-- PAGE 3 -->
 
 <div id="page3" class="page hidden">
+
 <div class="card">
-<h2>🌸 About My Mishtiii 🌸</h2>
+
+<h2>🌸 Dear Mishtiii 🌸</h2>
+
 <p>
-Mishtiii is cute, caring and truly special.
-She knows my moods, my secrets, my random thoughts and still stays by my side.
-Some people become friends, but a few become family.
-She's one of those rare people. 💕
+
+You are not just my best friend...
+
+You are one of the most special people in my life. ❤️
+
+Thank you for every smile, every laugh,
+every random conversation and every memory.
+
+Some people enter our life and stay as friends.
+
+But a few become family.
+
+You are one of those rare people.
+
+No matter where life takes us,
+I will always be grateful that I met someone
+as caring, cute and wonderful as you.
+
+Today is Best Friends Day,
+but honestly every day feels better
+because you're in it.
+
+Thank you for being YOU. 💕
+
+<br><br>
+
+Happy Best Friends Day ❤️
+
+<br><br>
+
+Forever Grateful,
+
+<br>
+
+<b>Your Butterscotchhh ✨</b>
+
 </p>
 
-<h2>💌 Dear Mishtiii</h2>
-<p>
-Thank you for every laugh, every memory and every conversation.
-Thank you for understanding me even when words aren't enough.
-Life feels brighter because you're in it.
-No matter where life takes us, I'll always be grateful that I met someone as wonderful as you.
-<br><br>
-Happy Best Friends Day ❤️
-<br><br>
-Forever grateful,<br>
-<b>Your Butterscotchhh ✨</b>
-</p>
 </div>
+
 </div>
 
 <script>
-for(let i=0;i<40;i++){
-let h=document.createElement('div');
-h.className='heart';
-h.innerHTML='💖';
-h.style.left=Math.random()*100+'vw';
-h.style.animationDuration=(5+Math.random()*5)+'s';
-document.body.appendChild(h);
+
+/* Floating Hearts */
+
+for(let i=0;i<60;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="💖";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=
+(4+Math.random()*6)+"s";
+
+heart.style.opacity=Math.random();
+
+document.body.appendChild(heart);
+
 }
 
-let c=5;
+/* Countdown */
+
+let count=5;
+
 let timer=setInterval(()=>{
-c--;
-document.getElementById('count').innerText=c;
-if(c<=0){
+
+count--;
+
+document.getElementById("count").innerText=count;
+
+if(count<=0){
+
 clearInterval(timer);
-document.getElementById('page1').classList.add('hidden');
-document.getElementById('page2').classList.remove('hidden');
+
+document.getElementById("page1").classList.add("hidden");
+
+document.getElementById("page2").classList.remove("hidden");
+
 typeText();
+
 }
+
 },1000);
 
-const msg="Dear Mishtiii... A little surprise from your Butterscotchhh ❤️";
+/* Typing Effect */
+
+const text=
+"She isn't just my Best Friend... ❤️ She is my Favourite Person. 💕";
+
 let i=0;
+
 function typeText(){
-let t=setInterval(()=>{
-document.getElementById('typed').innerHTML+=msg.charAt(i);
+
+let typing=setInterval(()=>{
+
+document.getElementById("typed").innerHTML+=text.charAt(i);
+
 i++;
-if(i>=msg.length) clearInterval(t);
-},70);
+
+if(i>=text.length){
+
+clearInterval(typing);
+
 }
 
-function showLetter(){
-document.getElementById('page2').classList.add('hidden');
-document.getElementById('page3').classList.remove('hidden');
+},70);
+
 }
+
+/* Open Letter */
+
+function showLetter(){
+
+document.getElementById("page2").classList.add("hidden");
+
+document.getElementById("page3").classList.remove("hidden");
+
+}
+
 </script>
+
 </body>
 </html>
